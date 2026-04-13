@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pokémon Viewer</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 p-6 flex justify-center">
+
+  <div class="w-full max-w-md">
+    <h1 class="text-2xl font-bold mb-4 text-center">Pokémon Card Viewer</h1>
+
+    <div class="flex gap-2 mb-4">
+      <input 
+        id="pokemonInput"
+        type="text"
+        placeholder="Enter Pokémon name..."
+        class="flex-1 p-2 border rounded"
+      />
+      <button 
+        id="searchBtn"
+        class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+      >
+        Search
+      </button>
+    </div>
+
+    <div id="card" class="bg-white p-4 rounded shadow text-center"></div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
