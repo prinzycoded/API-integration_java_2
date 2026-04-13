@@ -3,27 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-       <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <title>query filter</title>
 </head>
-<body class="mx-auto p-0">
-    <main class="flex flex-col gap-10 p-4 items-center justify-center">
-        <div class="flex gap-10 justify-between items-center gap-4">
-            <button>user 1</button>
-        </div>
-        <div>
-            <button>user 2</button>
-        </div>
-        <div>
-            <button>user 3</button>
-        </div>
-        <div>
-            <button>user 4</button>
-        </div>
-        <div>
-            <button>user 5</button>
-        </div>
-    </main>
+<body class="bg-gray-200 p-6">
+    <h1 class="text-2xl font-bold mb-4">User Posts</h1>
+    
+    <div id="buttons" class="flex gap-2 mb-6"></div>
+
+  
+  <ul id="posts" class="space-y-2"></ul>
+
+
+    <script src="script.js"></script>
     
 </body>
 </html>
