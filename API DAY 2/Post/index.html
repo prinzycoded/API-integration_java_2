@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Publish Blog Post</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-100 p-6 flex justify-center">
+
+  <div class="w-full max-w-lg bg-white p-6 rounded shadow">
+    <h1 class="text-2xl font-bold mb-4">Create Post</h1>
+
+    
+    <form id="postForm" class="space-y-4">
+      <input
+        id="title"
+        type="text"
+        placeholder="Post title"
+        class="w-full p-2 border rounded"
+      />
+
+      <textarea
+        id="body"
+        placeholder="Write your post..."
+        class="w-full p-2 border rounded h-32"
+      ></textarea>
+
+      <button
+        type="submit"
+        class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600"
+      >
+        Publish
+      </button>
+    </form>
+
+    
+    <div id="message" class="mt-4"></div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
